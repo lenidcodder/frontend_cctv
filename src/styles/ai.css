@@ -1,0 +1,9 @@
+.ai-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    width: var(--page-width);
+    padding: var(--page-padding) 0;
+    gap: var(--gap-in-pages);
+}

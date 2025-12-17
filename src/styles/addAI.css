@@ -1,0 +1,129 @@
+.overlay-background {
+  position: fixed;
+  inset: 0;
+  background-color: var(--background-black-transparent);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.overlay-content {
+  border-radius: 12px;
+  padding: 2rem;
+  width: var(--width-overlay);
+  max-width: 95%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  height: var(--height-overlay);
+}
+
+.ai-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ai-inputs {
+  display: flex;
+  gap: 2rem;
+}
+
+.ai-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ai-left label {
+  display: flex;
+  flex-direction: column;
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-basic);
+  color: var(--font-color-black);
+}
+
+.ai-left input,
+.ai-left textarea {
+  margin-top: 0.25rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.ai-left input:focus,
+.ai-left textarea:focus {
+  border-color: var(--border-color-active);
+}
+
+.ai-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: right;
+}
+
+.upload-section {
+  display: flex;
+  flex-direction: column;
+  align-items: self-end;
+  gap: 0.75rem;
+}
+
+.upload-section p {
+  color: var(--background-black-standard);
+}
+
+.ai-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.cancel-btn {
+  background-color: #e53935;
+  color: var(--text-color-white);
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.cancel-btn:hover {
+  background-color: #c62828;
+}
+
+.add-btn {
+  background-color: #111;
+  color: #fff;
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.add-btn:hover {
+  background-color: #333;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .ai-inputs {
+    flex-direction: column;
+  }
+
+  .ai-right {
+    width: 100%;
+  }
+}

@@ -1,0 +1,32 @@
+.search-container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0.5rem;
+
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    box-sizing: border-box;
+
+    transition: border-color 0.2s ease;
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    flex: 1;
+    min-width: 0;
+}
+
+.search-icon {
+    color: var(--border-color);
+}
+
+.search-container:focus-within {
+    border-color: var(--border-color-active);
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.search-container:focus-within .search-icon {
+    color: var(--border-color-active);
+}

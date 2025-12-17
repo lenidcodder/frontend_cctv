@@ -1,0 +1,15 @@
+.cameras-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: var(--page-width);
+    padding: var(--page-padding) 0;
+    gap: var(--gap-in-pages);
+}
+
+.camera-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    width: 100%;
+}
